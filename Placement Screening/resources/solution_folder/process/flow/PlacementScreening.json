@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "PlacementScreening",
+    "kind": "process",
+    "type": "flow",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "7dbf9962-45cb-484c-9ec9-a4b48582e3b5",
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "PlacementScreening"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "runtimeProfile": "Standard",
+      "type": "Flow",
+      "name": "PlacementScreening",
+      "package": {
+        "key": "3f40b505-39fe-4dae-bd44-761e4c5d9890"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180
+    },
+    "locks": [],
+    "key": "b0bd80f5-24e9-42e3-b021-7c54247a34be",
+    "files": []
+  }
+}

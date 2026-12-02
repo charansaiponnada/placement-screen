@@ -1,0 +1,22 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "PlacementScreening",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "7dbf9962-45cb-484c-9ec9-a4b48582e3b5",
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "PlacementScreening"
+    },
+    "locks": [],
+    "key": "3f40b505-39fe-4dae-bd44-761e4c5d9890",
+    "files": []
+  }
+}
